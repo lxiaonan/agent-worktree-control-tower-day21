@@ -1,0 +1,19 @@
+{
+  "steps": [
+    { "wait": 600 },
+    { "click": { "selector": "#loadSample" } },
+    { "wait": 800 },
+    { "click": { "selector": "#toggleLang" } },
+    { "wait": 700 },
+    { "click": { "selector": "#toggleLang" } },
+    { "wait": 700 },
+    { "fill": { "selector": "input[name='name']", "value": "New agent checkout" } },
+    { "fill": { "selector": "input[name='branch']", "value": "feat/new-agent-checkout" } },
+    { "fill": { "selector": "input[name='path']", "value": "C:\\Users\\luoyn\\Desktop\\aiproject\\new-agent-checkout" } },
+    { "fill": { "selector": "input[name='agent']", "value": "Codex" } },
+    { "fill": { "selector": "input[name='sizeGb']", "value": "6.2" } },
+    { "fill": { "selector": "input[name='port']", "value": "5173" } },
+    { "click": { "selector": "#worktreeForm button[type='submit']" } },
+    { "wait": 1000 }
+  ]
+}
